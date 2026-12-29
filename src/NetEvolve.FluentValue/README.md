@@ -7,3 +7,9 @@ This is a simple library that allows you to validate the given value against a s
 ```bash
 dotnet add package NetEvolve.FluentValue
 ```
+
+---
+
+> [!NOTE]
+> **Made with ❤️ by the NetEvolve Team**
+> Visit us at [https://daily-devops.net](https://daily-devops.net) for more information about our services and solutions.
