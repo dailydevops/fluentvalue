@@ -7,8 +7,6 @@
     <PackageReleaseNotes>$(RepositoryUrl)/releases</PackageReleaseNotes>
     <PackageTags>fluent;value;validation;</PackageTags>
     <CopyrightYearStart>2024</CopyrightYearStart>
-
-    <DisableRecommendedPackage>Meziantou.Analyzer</DisableRecommendedPackage>
   </PropertyGroup>
   <PropertyGroup>
     <NetEvolve_ProjectTargetFrameworks>net10.0;net11.0</NetEvolve_ProjectTargetFrameworks>
