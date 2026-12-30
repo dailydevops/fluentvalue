@@ -23,7 +23,8 @@ internal sealed class EndsWithConstraint : ConstraintBase
                 compare,
                 _comparison ?? default
             ),
-            string stringValue when _compareValue is char compare => stringValue.EndsWith(compare),
+            string stringValue when _compareValue is char compare => stringValue.Length > 0
+                && stringValue[^1] == compare,
             _ => false,
         };
 

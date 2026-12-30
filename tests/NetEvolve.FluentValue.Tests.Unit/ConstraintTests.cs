@@ -122,6 +122,7 @@ public class ConstraintTests
             () => (true, Value.EndsWith("World!"), "Hello World!"),
             () => (false, Value.EndsWith('?'), "Hello World!"),
             () => (true, Value.EndsWith('!'), "Hello World!"),
+            () => (false, Value.EndsWith('!'), string.Empty),
             () => (true, Value.EndsWith("world!", OrdinalIgnoreCase), "Hello World!"),
             () => (false, Value.EndsWith("123"), 123),
             // .EqualTo
@@ -145,6 +146,7 @@ public class ConstraintTests
             () => (true, Value.StartsWith("Hello"), "Hello World!"),
             () => (false, Value.StartsWith('?'), "Hello World!"),
             () => (true, Value.StartsWith('H'), "Hello World!"),
+            () => (false, Value.StartsWith('H'), string.Empty),
             () => (true, Value.StartsWith("hello", OrdinalIgnoreCase), "Hello World!"),
             () => (false, Value.StartsWith("123"), 123),
             // .WhiteSpace
